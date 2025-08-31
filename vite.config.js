@@ -6,5 +6,5 @@ const isProjectPage = repoName && !repoName.includes('.github.io')
 
 export default defineConfig({
   plugins: [react()],
-  base: isProjectPage ? `/${repoName}/` : '/'
+  base: '/' // Always root for custom domains
 })
